@@ -49,7 +49,7 @@ function invertirDinero() {//funcion para añadir cantidad invertida y calcular 
 	let resultadoMes;
 	let cantidadInvertir = Number(prompt("Introduzca la cantidad que desea invertir"));
 	if (cantidadInvertir > 0 && cantidadInvertir <= 1000) {
-		//resultadoMes = (cantidadInvertir + (cantidadInvertir*0.1));
+		
 		alert("Ha invertido " + cantidadInvertir + "" + divisa);
 		document.getElementById("añadirRegistro").innerHTML += "<li>Invertidos "
 			+ cantidadInvertir + "" + divisa + "</li>";
@@ -98,6 +98,5 @@ function subirNombre() {
 	document.getElementById("nombreEncabezado").innerText = nombreUsuario;
 
 }
-//document.getElementById("resultadoInversion").innerText = "El resultado en 1 mes sería: "+ resultadoMes+divisa;
 
 
