@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<!-- Autor: Rafael Salado Fernández -->
+<title></title>
+</head>
+
+<body>
+	<h1>Cuenta del Banco</h1>
+	<p id="nombreEncabezado">Nombre del Usuario</p>
+	<button onclick="subirNombre()">Iniciar sesion</button>
+	<br>
+	<select id="divisa" name="divisa">
+		<option selected disabled value="0">Seleccione una divisa</option>
+		<option value="1">Euro</option>
+		<option value="2">Dólar</option>
+	</select>
+	<input type="submit" id="enviardivisa" name="enviardivisa"
+		onclick="cambiarDivisa()">
+	<p id="mostrarSaldo">
+		Saldo: 0€
+		<!-- Aquí se mostrará el saldo del usuario -->
+	</p>
+	<p id="mostrarInvertido">Dinero invertido: 0€</p>
+	<p>Resultado de su inversión:</p>
+	<ul id="resultadoInversion">
+		<!-- Se mostrará la evolución de la inversion en 12 meses -->
+	</ul>
+
+	<br>
+	<input type="checkbox" id="validacion" onchange="comprobarValidacion()">
+	<button id="botonIngresar" onclick="ingresarDinero()" disabled>Ingresar</button>
+	<button id="botonRetirar" onclick="retirarDinero()" disabled>Retirar</button>
+	<button id="botonInvertir" onclick="invertirDinero()" disabled>Invertir</button>
+
+	<h3>REGISTRO DE ACCIONES</h3>
+	<ul id="añadirRegistro">
+		<!-- Futuro registro de acciones -->
+	</ul>
+
+	<script src="script.js"></script>
+</body>
+</html>
